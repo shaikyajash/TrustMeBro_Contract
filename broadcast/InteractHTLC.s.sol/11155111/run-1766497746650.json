@@ -1,0 +1,33 @@
+{
+  "transactions": [
+    {
+      "hash": null,
+      "transactionType": "CALL",
+      "contractName": null,
+      "contractAddress": "0x730be401ef981d199a0560c87dfddafd3ec1c493",
+      "function": "redeem(bytes32,bytes)",
+      "arguments": [
+        "0xb4201dba870bab01319baf509067e6b2aedc0308551256a08715ba96a843e688",
+        "0xdf80c882b8feb62b7166e91538ce34c67bb83c295484170b6423b1cbe77a4d22"
+      ],
+      "transaction": {
+        "from": "0x8420a27751393da2a250f4682e94833a57dc3649",
+        "to": "0x730be401ef981d199a0560c87dfddafd3ec1c493",
+        "gas": "0x1d779",
+        "value": "0x0",
+        "input": "0xf7ff7207b4201dba870bab01319baf509067e6b2aedc0308551256a08715ba96a843e68800000000000000000000000000000000000000000000000000000000000000400000000000000000000000000000000000000000000000000000000000000020df80c882b8feb62b7166e91538ce34c67bb83c295484170b6423b1cbe77a4d22",
+        "nonce": "0x2",
+        "chainId": "0xaa36a7"
+      },
+      "additionalContracts": [],
+      "isFixedGasLimit": false
+    }
+  ],
+  "receipts": [],
+  "libraries": [],
+  "pending": [],
+  "returns": {},
+  "timestamp": 1766497746650,
+  "chain": 11155111,
+  "commit": "1a25dc5"
+}
